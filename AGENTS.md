@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Shared page sections live in `src/components/site/` and are reused by the home page and the section's own route. Why: each nav item is a real page, without duplicating markup.
+- Brand colours, section backgrounds, shadows and animations are tokens/utilities in `src/styles.css`; components use those, not raw colour values. Why: keeps the brand palette in one place.
+- App images are Lovable asset pointers in `src/assets/*.asset.json`, imported for their `url`. Why: keeps binaries out of the repo.
